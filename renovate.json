@@ -1,0 +1,22 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Security updates only, in the secure/<release> branches that DocSpace Secure Rebuild takes with update_dependencies. The rebuild accepts changes of dependency files only (package.json, pnpm-lock.yaml, pnpm-workspace.yaml, yarn.lock, Directory.Packages.props, pom.xml).",
+  "baseBranches": ["/^secure\\/.+$/"],
+  "dependencyDashboard": true,
+  "dependencyDashboardTitle": "Dependency Dashboard (secure/<release> branches)",
+  "packageRules": [
+    {
+      "description": "No regular version updates: only the vulnerability alerts below open pull requests",
+      "matchPackageNames": ["*"],
+      "enabled": false
+    }
+  ],
+  "vulnerabilityAlerts": {
+    "enabled": true,
+    "labels": ["security"]
+  },
+  "osvVulnerabilityAlerts": true,
+  "lockFileMaintenance": { "enabled": false },
+  "prHourlyLimit": 0,
+  "prConcurrentLimit": 0
+}
