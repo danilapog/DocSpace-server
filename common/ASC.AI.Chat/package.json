@@ -39,7 +39,7 @@
     "cookie-parser": "1.4.5",
     "cors": "^2.8.5",
     "date-and-time": "^2.4.1",
-    "express": "4.17.1",
+    "express": "4.20.0",
     "morgan": "1.10.0",
     "nconf": "^0.10.0",
     "openai": "^5.22.0",
