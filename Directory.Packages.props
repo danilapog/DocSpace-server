@@ -87,7 +87,7 @@
     <PackageVersion Include="Ical.Net" Version="4.3.1" />
     <PackageVersion Include="Joonasw.AspNetCore.SecurityHeaders" Version="6.0.0" />
     <PackageVersion Include="JWT" Version="11.1.0" />
-    <PackageVersion Include="log4net" Version="3.0.3" />
+    <PackageVersion Include="log4net" Version="3.3.0" />
     <PackageVersion Include="Magick.NET-Q8-AnyCPU" Version="15.0.0" />
     <PackageVersion Include="MailKit" Version="4.18.1" />
     <!-- Transitive pin: Aspire.Hosting 13.6.5 (via StreamJsonRpc 2.25.29) pulls MessagePack 2.5.302, which has a known moderate-severity vulnerability (GHSA-qhrr-8q5h-9q3h, fixed in 2.5.303). Stay on 2.x: StreamJsonRpc is built against the 2.x API. Drop the pin once Aspire ships a patched dependency. -->
